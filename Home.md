@@ -1,1 +1,98 @@
-Welcome to the FreeMeApp-V1 wiki!
+FreeMe Grocery List App Design Document
+[Back to top ^](#)
+
+## Table of Contents
+  * [App Design](#app-design)
+	* [Objective](#objective)
+	* [Audience](#audience)
+	* [Experience](#experience)
+  * [Technical](#technical)
+	* [Screens](#Screens)
+	* [External services](#external-services)
+	* [Views, View Controllers, and other Classes](#Views-View-Controllers-and-other-Classes)
+  * [MVP Milestones](#mvp-milestones)
+	* [Week 1](#week-1)
+	* [Week 2](#week-2)
+	* [Week 3](#week-3)
+	* [Week 4](#week-4)
+	* [Week 5](#week-5)
+	* [Week 6](#week-6)
+
+---
+
+### App Design
+
+#### Objective
+Allow users to easily make grocery lists on their phones
+
+#### Audience
+Anyone who needs to keep track of their grocery lists without making physical notes which can be misplaced.
+
+#### Experience
+People have many things to do and limited memory space to remember everything. Grocery lists are one of these things that are important to complete but may not be worth committing to memory. Grocery lists on paper usually get misplaced. Imagine being able to retrieve and organize your grocery lists in a simple, elegant way on your mobile phone. Free Up your memory for the important things in your life, with FREEME grocery list app.
+
+[Back to top ^](#)
+
+---
+
+### Technical
+
+#### Screens
+* List of grocery lists
+* Display list editor
+* Display Item editor
+
+#### External services
+* [Realm](https://realm.io)
+
+#### Views, View Controllers, and other Classes
+* Views
+  * `ListListTableViewCell`
+* View Controllers
+  * `ListListTableViewController`
+  * `DisplayListViewController`
+* Other Classes and/or extensions
+  * `RealmHelper`
+  * `NSDate+ConvertToString`
+
+#### Data models
+* List
+
+[Back to top ^](#)
+
+---
+### Paper Prototype:
+Reason for test:
+To assess whether the user can quickly and intuitively navigate to all the screens of my app
+
+13 July 2016:
+![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1468393209/CAM02549_n0cv1a.jpg)
+![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1468393191/CAM02548_uodwnv.jpg)
+
+### MVP Milestones
+[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+
+#### Week 1
+_planing your app_
+* 2 days: Establish data model
+* Set up project environment
+* 3 days: Develop core app wireframe and application flow
+* Create and populate table views
+
+#### Week 2
+_finishing a usable build_
+* 2 days: Pass data through the seques
+* 3 days: data persistence with Realm
+
+#### Week 3
+* 2 days: User testing and feedback
+* 3 days: Debugging and polishing up
+
+#### Week 4
+* Make app icon
+* Taking screenshots
+* Write copy for App Store page
+* Practice pitching for Demo Day
+
+
+[Back to top ^](#)
