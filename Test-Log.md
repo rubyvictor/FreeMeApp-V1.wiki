@@ -5,7 +5,7 @@ Test 1:  Add apples, milk and toilet paper to grocery list.
 Log:
 - If user clicks on existing list, no icon to add("+") list from that screen
 - Give some hint to select category of item
-- icons not clear to represent type of item
+- icons do not represent item category clearly
 - item content field not necessary
 
 Test 2: Edit grocery list to remove item
