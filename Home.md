@@ -56,7 +56,30 @@ People have many things to do and limited memory space to remember everything. G
   * `NSDate+ConvertToString`
 
 #### Data models
-* List
+* List Class
+	* var arrayOfItems
+	* functions
+		* duplicateList
+		* addItem
+		* removeItem
+		* countItem
+* Item Class
+	* var name
+	* enum Category {
+			case Beverages
+			case Bakery
+			case CannedGoods
+			case Dairy
+			case BakingGoods
+			case FrozenFoods
+			case Meat
+			case FreshFood
+			case Cleaning
+			case PaperGoods
+			case PersonalCare
+			case BabyCare
+		}
+	* state: bool //bought //not bought
 
 [Back to top ^](#)
 
