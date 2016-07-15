@@ -96,6 +96,14 @@ To assess whether the user can quickly and intuitively navigate to all the scree
 Created basic UI tableviews, controllers and segues to test with fake data. Set up parse server, imported parse SDK but yet to parse data.
 ![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1468552145/Screen_Shot_2016-07-15_at_11.05.09_AM_jitqec.png)
 
+![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1468552789/Screen_Shot_2016-07-15_at_11.15.24_AM_cd8mq4.png)
+
+![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1468552796/Screen_Shot_2016-07-15_at_11.15.57_AM_zfsovq.png)
+
+![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1468552800/Screen_Shot_2016-07-15_at_11.16.28_AM_asmzrz.png)
+
+![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1468552804/Screen_Shot_2016-07-15_at_11.16.48_AM_hybnid.png)
+
 ### MVP Milestones
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
