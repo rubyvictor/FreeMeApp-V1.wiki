@@ -92,6 +92,10 @@ To assess whether the user can quickly and intuitively navigate to all the scree
 ![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1468393209/CAM02549_n0cv1a.jpg)
 ![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1468393191/CAM02548_uodwnv.jpg)
 
+15 July 2016:
+Created basic UI tableviews, controllers and segues to test with fake data. Set up parse server, imported parse SDK but yet to parse data.
+![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1468552145/Screen_Shot_2016-07-15_at_11.05.09_AM_jitqec.png)
+
 ### MVP Milestones
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
