@@ -11,4 +11,3 @@ Log:
 Test 2: Edit grocery list to remove item
 - no thrash button in edit item screen
 - no buttons in each item to check off items
-- 
