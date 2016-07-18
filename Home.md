@@ -44,6 +44,7 @@ People have many things to do and limited memory space to remember everything. G
 
 #### External services
 * [Realm](https://realm.io)
+* Parse
 
 #### Views, View Controllers, and other Classes
 * Views
@@ -51,6 +52,7 @@ People have many things to do and limited memory space to remember everything. G
 * View Controllers
   * `ListListTableViewController`
   * `DisplayListViewController`
+  * `NewItemViewController`
 * Other Classes and/or extensions
   * `RealmHelper`
   * `NSDate+ConvertToString`
@@ -58,13 +60,14 @@ People have many things to do and limited memory space to remember everything. G
 #### Data models
 * List Class
 	* var arrayOfItems
-	* functions
-		* duplicateList
-		* addItem
-		* removeItem
-		* countItem
+        * var title
+        * var modificationTime
+        * var count
 * Item Class
 	* var name
+        * var itemState // bought or not bought
+        * var itemCategory
+        * var itemCount
 	* enum Category {
 			case Beverages
 			case Bakery
@@ -79,7 +82,6 @@ People have many things to do and limited memory space to remember everything. G
 			case PersonalCare
 			case BabyCare
 		}
-	* state: bool //bought //not bought
 
 [Back to top ^](#)
 
