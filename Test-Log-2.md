@@ -9,3 +9,4 @@ test log 2 - 15 July 2016
 * title textField missing in "Add Items"
 * quantity if left empty, crashes the app
 * new item is added to list, even if itemName and itemCategory textField and collectionViewButton respectively omitted
+* list title in top navbar needs to show the specific list clicked on by the user
