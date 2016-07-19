@@ -119,7 +119,8 @@ _planing your app_
 #### Week 2
 _finishing a usable build_
 * 2 days: Pass data through the seques
-* 3 days: data persistence with Realm
+* 1 day: Set up data model in Parse
+* 1-2 days: Test Realm for data persistence
 
 #### Week 3
 * 2 days: User testing and feedback
