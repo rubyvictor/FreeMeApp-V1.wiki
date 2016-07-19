@@ -106,6 +106,9 @@ Created basic UI tableviews, controllers and segues to test with fake data. Set 
 
 ![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1468552804/Screen_Shot_2016-07-15_at_11.16.48_AM_hybnid.png)
 
+19 July 2016: Prototype with added screens and most of the core features
+![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1468892795/Screen_Shot_2016-07-19_at_9.44.10_AM_w4mr2y.png)
+
 ### MVP Milestones
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
