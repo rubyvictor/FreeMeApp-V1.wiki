@@ -123,7 +123,7 @@ _finishing a usable build_
 * 1-2 days: Test Realm for data persistence
 
 #### Week 3
-* 2 days: User testing and feedback
+* 2 days: User testing and feedback, implement parse in code.
 * 3 days: Debugging and polishing up
 
 #### Week 4
