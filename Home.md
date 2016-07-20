@@ -129,8 +129,12 @@ _finishing a usable build_
 * 1-2 days: Test Realm for data persistence
 
 #### Week 3
-* 2 days: User testing and feedback, implement parse in code.
-* 3 days: Debugging and polishing up
+* 4 days:
+  * 1 day: debug newListViewController and segues
+  * 1 day: Improve UI - adjust collectionView cell sizes, spacing and padding to show 2-columns in screen and maximize auto-layout.
+  * 1 day: Insert user hint/instruction for respective screens
+  * 1 day: implement apple color schemes.  Green RGB 76-217-100, Yellow RGB 255-204-0 and Red.
+* 1 day: implement parse and save states.
 
 #### Week 4
 * Make app icon
