@@ -112,10 +112,8 @@ Created basic UI tableviews, controllers and segues to test with fake data. Set 
 19 July 2016 - App flow:
 ![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1468893501/Screen_Shot_2016-07-19_at_9.52.46_AM_bpj5sd.png) -> ![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1468893501/Screen_Shot_2016-07-19_at_9.55.44_AM_j57pje.png) -> ![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1468893501/Screen_Shot_2016-07-19_at_9.56.12_AM_xq8pta.png) -> ![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1468893501/Screen_Shot_2016-07-19_at_9.56.33_AM_fk9zxg.png)
 -> error screen if itemNameTextField is empty when saving: ![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1468897462/Screen_Shot_2016-07-19_at_11.03.23_AM_mrrrpl.png)  
-### MVP Milestones
-[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
-21 July 2016 - more polished app:
+##21 July 2016 - more polished app:
 ![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1469094731/Screen_Shot_2016-07-21_at_5.47.14_PM_dp9bvz.png)
 ![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1469094733/Screen_Shot_2016-07-21_at_5.47.26_PM_iylglk.png)
 ![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1469094731/Screen_Shot_2016-07-21_at_5.47.59_PM_lvwiex.png)
@@ -123,6 +121,8 @@ Created basic UI tableviews, controllers and segues to test with fake data. Set 
 ![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1469094731/Screen_Shot_2016-07-21_at_5.48.19_PM_zud2f2.png)
 ![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1469094732/Screen_Shot_2016-07-21_at_5.49.14_PM_bb8soi.png)
 
+### MVP Milestones
+[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 #### Week 1
 _planing your app_
 * 2 days: Establish data model
