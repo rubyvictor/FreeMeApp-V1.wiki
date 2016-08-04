@@ -121,6 +121,15 @@ Created basic UI tableviews, controllers and segues to test with fake data. Set 
 ![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1469094731/Screen_Shot_2016-07-21_at_5.48.19_PM_zud2f2.png)
 ![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1469094732/Screen_Shot_2016-07-21_at_5.49.14_PM_bb8soi.png)
 
+App shipped
+App Icon
+![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1470287950/FreeMeIcon_jqcgy6.jpg)
+Screenshots
+![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1470287951/iphone6plus_tfqr9d.jpg)
+![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1470287951/iphone6_hge9lg.jpg)
+![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1470287951/iphone5_rm77uw.jpg)
+![](http://res.cloudinary.com/dw8sniwdq/image/upload/v1470287951/iphone5s_xqv3cx.jpg)
+
 ### MVP Milestones
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 #### Week 1
